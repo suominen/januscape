@@ -66,7 +66,7 @@ run, but the only thing you should leave behind is the edited tracker
       whether 5.15.y or 5.10.y ever pick it up (still unpatched at seed).
       The backport is a cherry-pick with a NEW sha, so search by upstream
       reference/subject, not `git tag --contains`:
-        git -C ~/src/linux/stable log origin/linux-<series>.y \
+        git -C ~/src/linux/stable log v<series>..origin/linux-<series>.y \
           --grep=81ccda30b4e8 --grep='unexpected role' --format='%h %s'
       Empty output means the series is still unpatched.
       The upstream rows are the "Linux kernel" distribution at the top
